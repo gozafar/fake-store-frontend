@@ -24,9 +24,9 @@ npm run build        # type-check and build for production
 - Accessible focus styles, responsive grid, semantic landmarks
 
 ## Key files
-- `src/store/index.ts`, `src/store/hooks.ts` — store setup and typed hooks
-- `src/features/products/productsSlice.ts` — product state, filters, thunks/selectors
-- `src/features/favorites/favoritesSlice.ts` — favorites state and toggles
+- `src/store/index.ts`, `src/hooks/storeHooks.ts` — store setup and typed hooks
+- `src/store/productsSlice.ts` — product state, filters, thunks/selectors
+- `src/store/favoritesSlice.ts` — favorites state and toggles
 - `src/pages/*` — Products, Product Detail, Favorites pages
 - `src/components/*` — Layout, SearchFilterBar, ProductGrid/Card, InfoState, hooks
 - `src/services/productsApi.ts` — Fake Store API calls

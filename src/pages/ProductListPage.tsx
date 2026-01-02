@@ -12,12 +12,12 @@ import {
   setSearch,
   setSort,
   fetchProductsThunk,
-} from '../features/products/productsSlice'
+} from '../store/productsSlice'
 import {
   selectFavoriteIds,
   toggleFavorite,
-} from '../features/favorites/favoritesSlice'
-import { useAppDispatch, useAppSelector } from '../store/hooks'
+} from '../store/favoritesSlice'
+import { useAppDispatch, useAppSelector } from '../hooks/storeHooks'
 
 const ProductListPage = () => {
   const dispatch = useAppDispatch()

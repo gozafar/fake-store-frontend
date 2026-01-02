@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { NavLink } from 'react-router-dom'
-import { selectFavoriteIds } from '../features/favorites/favoritesSlice'
-import { useAppSelector } from '../store/hooks'
+import { selectFavoriteIds } from '../store/favoritesSlice'
+import { useAppSelector } from '../hooks/storeHooks'
 
 type LayoutProps = {
   children: ReactNode

@@ -1,27 +1,18 @@
 import type { PropsWithChildren, ReactElement } from 'react'
 import { MemoryRouter } from 'react-router-dom'
-import { configureStore } from '@reduxjs/toolkit'
 import { render } from '@testing-library/react'
 import type { RenderOptions } from '@testing-library/react'
-import favoritesReducer from '../features/favorites/favoritesSlice'
-import productsReducer from '../features/products/productsSlice'
-import type { RootState } from '../store'
+import { setupStore, type PreloadedState } from '../store'
 import { Provider } from 'react-redux'
 
 type ExtendedRenderOptions = Omit<RenderOptions, 'queries'> & {
   route?: string
-  preloadedState?: Partial<RootState>
+  preloadedState?: PreloadedState
   withRouter?: boolean
 }
 
-export function createTestStore(preloadedState?: Partial<RootState>) {
-  return configureStore({
-    reducer: {
-      products: productsReducer,
-      favorites: favoritesReducer,
-    },
-    preloadedState,
-  })
+export function createTestStore(preloadedState?: PreloadedState) {
+  return setupStore(preloadedState)
 }
 
 export function renderWithProviders(

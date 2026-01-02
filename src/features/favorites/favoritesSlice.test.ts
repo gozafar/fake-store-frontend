@@ -2,7 +2,7 @@
 import favoritesReducer, {
   clearFavorites,
   toggleFavorite,
-} from './favoritesSlice'
+} from '../../store/favoritesSlice'
 
 describe('favoritesSlice', () => {
   it('toggles favorites', () => {

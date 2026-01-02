@@ -4,9 +4,9 @@ import {
   createSlice,
 } from '@reduxjs/toolkit'
 import type { PayloadAction } from '@reduxjs/toolkit'
-import { fetchProductById, fetchProducts } from '../../services/productsApi'
-import type { PriceSort, Product } from '../../types'
-import type { RootState } from '../../store'
+import { fetchProductById, fetchProducts } from '../services/productsApi'
+import type { PriceSort, Product } from '../types'
+import type { RootState } from './index'
 
 type RequestState = 'idle' | 'loading' | 'succeeded' | 'failed'
 

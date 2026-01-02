@@ -6,12 +6,12 @@ import {
   selectDetailError,
   selectDetailStatus,
   selectProductById,
-} from '../features/products/productsSlice'
+} from '../store/productsSlice'
 import {
   selectIsFavorite,
   toggleFavorite,
-} from '../features/favorites/favoritesSlice'
-import { useAppDispatch, useAppSelector } from '../store/hooks'
+} from '../store/favoritesSlice'
+import { useAppDispatch, useAppSelector } from '../hooks/storeHooks'
 
 const ProductDetailPage = () => {
   const params = useParams()

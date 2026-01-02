@@ -7,7 +7,7 @@ import {
   setCategory,
   setSearch,
   setSort,
-} from './productsSlice'
+} from '../../store/productsSlice'
 import { createTestStore } from '../../test/utils'
 
 const sampleProducts = [

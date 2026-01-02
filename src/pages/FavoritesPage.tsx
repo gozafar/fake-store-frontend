@@ -6,13 +6,13 @@ import {
   selectError,
   selectStatus,
   fetchProductsThunk,
-} from '../features/products/productsSlice'
+} from '../store/productsSlice'
 import {
   clearFavorites,
   selectFavoriteIds,
   toggleFavorite,
-} from '../features/favorites/favoritesSlice'
-import { useAppDispatch, useAppSelector } from '../store/hooks'
+} from '../store/favoritesSlice'
+import { useAppDispatch, useAppSelector } from '../hooks/storeHooks'
 
 const FavoritesPage = () => {
   const dispatch = useAppDispatch()
